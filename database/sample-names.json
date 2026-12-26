@@ -1,0 +1,136 @@
+{
+ "teachers": [
+  "Sunita Deshmukh",
+  "Ramesh Iyer",
+  "Farida Shaikh",
+  "Anil Kumar",
+  "Geeta Menon",
+  "Harpreet Kaur",
+  "Suresh Patil",
+  "Leela Thomas",
+  "Vikram Rathore",
+  "Nandini Ghosh"
+ ],
+ "students": [
+  [
+   "Aarav Bose",
+   "Aarav Sharma",
+   "Farhan Reddy",
+   "Farhan Shaikh",
+   "Harsh Reddy",
+   "Harsh Shaikh",
+   "Samar Bose",
+   "Samar Sharma",
+   "Yusuf Bose",
+   "Yusuf Sharma"
+  ],
+  [
+   "Bhavna Gupta",
+   "Bhavna Sharma",
+   "Diya Gupta",
+   "Diya Sharma",
+   "Jaspreet Fernandes",
+   "Jaspreet Shaikh",
+   "Sneha Fernandes",
+   "Sneha Shaikh",
+   "Tara Gupta",
+   "Tara Sharma"
+  ],
+  [
+   "Kabir Gupta",
+   "Kabir Mehta",
+   "Nikhil Gupta",
+   "Nikhil Mehta",
+   "Omkar Fernandes",
+   "Omkar Singh",
+   "Pranav Gupta",
+   "Pranav Mehta",
+   "Vihaan Fernandes",
+   "Vihaan Singh"
+  ],
+  [
+   "Ananya Khan",
+   "Ananya Mehta",
+   "Kavya Singh",
+   "Kavya Verma",
+   "Myra Khan",
+   "Myra Mehta",
+   "Sana Singh",
+   "Sana Verma",
+   "Simran Khan",
+   "Simran Mehta"
+  ],
+  [
+   "Imran Rao",
+   "Imran Verma",
+   "Joseph Iyer",
+   "Joseph Khan",
+   "Karan Iyer",
+   "Karan Khan",
+   "Rohan Iyer",
+   "Rohan Khan",
+   "Varun Rao",
+   "Varun Verma"
+  ],
+  [
+   "Aisha Iyer",
+   "Aisha Pillai",
+   "Anjali Iyer",
+   "Anjali Pillai",
+   "Gauri Nair",
+   "Gauri Rao",
+   "Meera Iyer",
+   "Meera Pillai",
+   "Nisha Nair",
+   "Nisha Rao"
+  ],
+  [
+   "Aditya Kulkarni",
+   "Aditya Nair",
+   "Ishaan Patel",
+   "Ishaan Pillai",
+   "Manav Patel",
+   "Manav Pillai",
+   "Reyansh Patel",
+   "Reyansh Pillai",
+   "Tanish Kulkarni",
+   "Tanish Nair"
+  ],
+  [
+   "Chitra Joshi",
+   "Chitra Patel",
+   "Fatima Chauhan",
+   "Fatima Kulkarni",
+   "Lakshmi Joshi",
+   "Lakshmi Patel",
+   "Pooja Chauhan",
+   "Pooja Kulkarni",
+   "Zoya Joshi",
+   "Zoya Patel"
+  ],
+  [
+   "Arjun Joshi",
+   "Arjun Yadav",
+   "Dev Chauhan",
+   "Dev Das",
+   "Lakshya Joshi",
+   "Lakshya Yadav",
+   "Rahul Chauhan",
+   "Rahul Das",
+   "Sahil Joshi",
+   "Sahil Yadav"
+  ],
+  [
+   "Esha Reddy",
+   "Esha Yadav",
+   "Ira Bose",
+   "Ira Das",
+   "Neha Reddy",
+   "Neha Yadav",
+   "Priya Reddy",
+   "Priya Yadav",
+   "Riya Bose",
+   "Riya Das"
+  ]
+ ]
+}

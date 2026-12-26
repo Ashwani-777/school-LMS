@@ -1,0 +1,13 @@
+{
+  "name": "school-attendance",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Attendance for 10 classes, 10 teachers and 100 students",
+  "main": "server.js",
+  "scripts": {
+    "setup": "node --env-file=.env setup.js",
+    "start": "node --env-file=.env server.js"
+  },
+  "engines": { "node": ">=20.12" },
+  "dependencies": { "pg": "^8.11.0" }
+}

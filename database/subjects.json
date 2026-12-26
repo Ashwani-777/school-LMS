@@ -1,0 +1,15 @@
+{
+  "exams": [["Unit test", 25], ["Half yearly", 100], ["Annual", 100]],
+  "subjects": {
+    "1": ["English", "Hindi", "Mathematics", "Environmental Studies", "Drawing"],
+    "2": ["English", "Hindi", "Mathematics", "Environmental Studies", "Drawing"],
+    "3": ["English", "Hindi", "Mathematics", "Environmental Studies", "Computer"],
+    "4": ["English", "Hindi", "Mathematics", "Environmental Studies", "Computer"],
+    "5": ["English", "Hindi", "Mathematics", "Environmental Studies", "Computer"],
+    "6": ["English", "Hindi", "Sanskrit", "Mathematics", "Science", "Social Science"],
+    "7": ["English", "Hindi", "Sanskrit", "Mathematics", "Science", "Social Science"],
+    "8": ["English", "Hindi", "Sanskrit", "Mathematics", "Science", "Social Science"],
+    "9": ["English", "Hindi", "Mathematics", "Science", "Social Science", "Computer"],
+    "10": ["English", "Hindi", "Mathematics", "Science", "Social Science", "Computer"]
+  }
+}
